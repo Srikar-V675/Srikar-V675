@@ -15,5 +15,6 @@ Six ADMET property models at Aurigene Oncology. Four existing models were improv
 
 ## Links
 - Portfolio: https://vsrikar.in
+- Digital garden: https://kaizen.vsrikar.in
 - Email: vsrikar44@gmail.com
 - AWS Certified Cloud Practitioner (2024), AWS Certified AI Practitioner (2026), Claude Certified Architect Foundations (2026)
